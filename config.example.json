@@ -1,0 +1,16 @@
+{
+  "modo": "personal",
+  "numerosPermitidos": [],
+  "permitirGrupos": false,
+  "paquete": "Stickers con audio",
+  "autor": "Bot de stickers",
+  "encuadre": "ajustar",
+  "segundosMaximos": 10,
+  "pesoMaximoKB": 1000,
+  "tiktokMaximo": 20,
+  "esperaSegundos": 5,
+  "minutosParaExpirar": 15,
+  "maxMBPorArchivo": 64,
+  "numeroParaCodigo": "",
+  "debug": false
+}

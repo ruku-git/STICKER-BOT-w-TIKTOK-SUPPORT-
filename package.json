@@ -1,0 +1,21 @@
+{
+  "name": "bot-stickers-whatsapp",
+  "version": "1.0.0",
+  "description": "Bot de WhatsApp que convierte imagenes, GIFs y videos en stickers, con o sin audio",
+  "type": "module",
+  "main": "src/index.js",
+  "private": true,
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node scripts/test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "7.0.0-rc14",
+    "pino": "10.4.0",
+    "playwright-core": "1.66.1",
+    "qrcode-terminal": "0.12.0"
+  }
+}

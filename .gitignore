@@ -1,0 +1,13 @@
+node_modules/
+tmp/
+
+# Datos privados: nunca se suben
+# sesión de WhatsApp
+auth/
+auth-anterior-*/
+# contactos, configuración de chats, sesión de TikTok y registros
+datos/
+# tu configuración (puede tener números); el ejemplo es config.example.json
+config.json
+
+*.log
